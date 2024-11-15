@@ -11,7 +11,7 @@
     "types": [],
     "compounds": [
         {
-            "name": "Hyuu::Geometry::Properties::get_mesh_normal_property_name",
+            "name": "Hyuu::Geometry::Property::get_mesh_normal_property_name",
             "metadata": [
                 {
                     "metaName": "io_nodes",
